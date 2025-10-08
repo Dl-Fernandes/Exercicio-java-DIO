@@ -1,18 +1,38 @@
-## Getting Started
+# 🧭 Desafio de Controle de Fluxo - DIO 
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Projeto desenvolvido como parte do curso **Java Básico** da [DIO](https://www.dio.me/).
 
-## Folder Structure
+---
+## 📓 Descrição do Desafio
 
-The workspace contains two folders by default, where:
+O objetivo deste desafio é exercitar os conceitos aprendidos sobre **estrutura de controle de fluxo Java**, com laços de repetição e tratamentos de exceção.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+O projeto solicita dois números inteiros informados pelo usuário via terminal, e com base neles realiza um contador.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+---
+## ⚙️ Regras do Programa
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+1 - O sistema deve receber **dois números inteiros** como entrada.
 
-## Dependency Management
+2 - O programa deverá calcular a **quantidade de interações** entre os dois números e imprimir no console, usando um **laço for**.
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+3 - Caso o **primeiro número** informado seja **maior que o segundo**, o sistema deverá lançar uma exceção personalizada.
+
+---
+## 🧩 Estrutura do Projeto
+
+📂 DESAFIOCONTROLEFLUXO 
+
+-> 📜 **Contador.java** (contém a lógica principal do programa)
+
+-> 📜 **ParametrosInvalidosException.java** (define a exceção personalizada usada para validar os parâmetros)
+
+-> 📜 **README.md**
+
+---
+## 🧠 Conceitos Aplicados
+
+* Estrutura de controle (while, for, if)
+* Criação e lançamento de exceções personalizadas
+* Entrada de dados con **Scanner**
+* Boas práticas na organização de código java
